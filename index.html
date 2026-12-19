@@ -9,7 +9,7 @@
     :root{color-scheme:light;--navy:#17324d;--ink:#263c4e;--muted:#526879;--accent:#235d7d;--light:#f2f6f8;--border:#d6e2e8}
     *{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6}
     a{color:var(--accent)}a:focus-visible{outline:3px solid #dfaa51;outline-offset:4px}
-    .wrap{max-width:1190px;margin:0 auto;padding:0 28px}
+    .wrap{max-width:1450px;margin:0 auto;padding:0 28px}
     header{background:var(--navy);color:#fff;padding:55px 0 48px}
     .byline{color:#cddce8;font-size:.9rem;font-weight:600;margin:0 0 18px}
     h1{margin:0;font-size:clamp(2.25rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.04em}
@@ -22,8 +22,8 @@
     .story-header h2{margin:0}
     .card{background:white;border:1px solid var(--border);border-radius:10px;overflow:hidden}
     .viz-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:white;border-top:1px solid var(--border)}
-    .tableauPlaceholder{width:1016px;min-height:991px;margin:0 auto;position:relative}
-    .tableauPlaceholder img{max-width:1016px;height:auto;display:block}
+    .tableauPlaceholder{width:1360px;min-height:1627px;margin:0 auto;position:relative}
+    .tableauPlaceholder img{max-width:1360px;height:auto;display:block}
     .button{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;border-radius:6px;font-size:.92rem;font-weight:600;padding:9px 14px;white-space:nowrap}
     .button:hover{background:#234d72}
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:15px}
@@ -36,6 +36,7 @@
     .summary p{margin:0 0 12px}.summary p:last-child{margin:0}
     footer{border-top:1px solid var(--border);padding:22px 0;color:var(--muted);font-size:.88rem;background:white}
     .mobile-tip{display:none}
+    @media(max-width:1430px){.mobile-tip{display:block}.tableauPlaceholder{margin:0}}
     @media(max-width:800px){.wrap{padding:0 16px}header{padding:38px 0 34px}.story-header{padding:16px}.grid{grid-template-columns:1fr}.summary{padding:18px}.mobile-tip{display:block}.tableauPlaceholder{margin:0}.metric .numbers{font-size:1.5rem}}
   </style>
 </head>
@@ -56,19 +57,17 @@
           <p>Navigate the five story points to examine geography, finances, search interest, attendance, and competing boundaries.</p>
           <p class="mobile-tip">On a smaller screen, scroll horizontally or open Tableau Public directly.</p>
         </div>
-        <a class="button" href="https://public.tableau.com/views/WesleyLine_Polished/Story1" target="_blank" rel="noopener noreferrer">Open in Tableau Public ↗</a>
+        <a class="button" href="https://public.tableau.com/views/WesleyLine_Polished/WesleyLine" target="_blank" rel="noopener noreferrer">Open in Tableau Public ↗</a>
       </div>
       <div class="viz-scroll" tabindex="0" aria-label="Scrollable Tableau visualization">
-        <div class="tableauPlaceholder" id="viz1797653248882">
-          <noscript><a href="https://public.tableau.com/views/WesleyLine_Polished/Story1"><img alt="The Wesley Line interactive story" src="https://public.tableau.com/static/images/We/WesleyLine_Polished/Story1/1_rss.png" style="border:none"></a></noscript>
+        <div class="tableauPlaceholder" id="viz1797660842108">
+          <noscript><a href="https://public.tableau.com/views/WesleyLine_Polished/WesleyLine"><img alt="The Wesley Line interactive story" src="https://public.tableau.com/static/images/G5/G52ZP3Y5F/1_rss.png" style="border:none"></a></noscript>
           <object class="tableauViz" style="display:none">
             <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
             <param name="embed_code_version" value="3">
-            <param name="site_root" value="">
-            <param name="name" value="WesleyLine_Polished/Story1">
-            <param name="tabs" value="no">
+            <param name="path" value="shared/G52ZP3Y5F">
             <param name="toolbar" value="yes">
-            <param name="static_image" value="https://public.tableau.com/static/images/We/WesleyLine_Polished/Story1/1.png">
+            <param name="static_image" value="https://public.tableau.com/static/images/G5/G52ZP3Y5F/1.png">
             <param name="animate_transition" value="yes">
             <param name="display_static_image" value="yes">
             <param name="display_spinner" value="yes">
@@ -80,10 +79,10 @@
         </div>
         <script>
         (function(){
-          var divElement=document.getElementById('viz1797653248882');
+          var divElement=document.getElementById('viz1797660842108');
           var vizElement=divElement.getElementsByTagName('object')[0];
-          vizElement.style.width='1016px';
-          vizElement.style.height='991px';
+          vizElement.style.width='1360px';
+          vizElement.style.height='1627px';
           var scriptElement=document.createElement('script');
           scriptElement.src='https://public.tableau.com/javascripts/api/viz_v1.js';
           vizElement.parentNode.insertBefore(scriptElement,vizElement);
